@@ -1,32 +1,6 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Order StrawBee — Sizes & Prices</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
-  <style>
-    :root{--cream:#fffaf0;--pink:#e92d61;--honey:#f5b83e;--brown:#332116;--ink:#251c19}
-    *{box-sizing:border-box}html,body{min-height:100%;margin:0;background:#1e1713}body{font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(circle at 18% 9%,#fff4cf 0 13%,transparent 30%),linear-gradient(135deg,#fff9ed,#ffe0ea 54%,#f6d293);padding:24px;display:grid;place-items:center}
-    .page{width:min(1050px,100%);padding:clamp(24px,5vw,65px);border-radius:34px;background:rgba(255,250,240,.78);box-shadow:0 24px 80px rgba(62,32,17,.22);position:relative;overflow:hidden}.page:after{content:'🍓';position:absolute;right:-24px;top:-30px;font-size:190px;opacity:.13;transform:rotate(20deg)}
-    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;z-index:1}.brand{font-family:Fraunces,serif;font-size:27px;font-weight:800;letter-spacing:-1.7px;text-decoration:none;color:var(--brown)}.brand i{color:var(--pink);font-style:normal}.back{font-size:13px;font-weight:700;text-decoration:none;color:#76513b;transition:.2s}.back:hover{color:var(--pink);transform:translateX(-3px)}
-    header{text-align:center;max-width:610px;margin:58px auto 43px;position:relative;z-index:1}.kicker{font-size:11px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--pink)}h1{font-family:Fraunces,serif;font-size:clamp(45px,7vw,76px);letter-spacing:-.065em;line-height:.92;margin:14px 0 17px;color:var(--brown)}header p{color:#725849;line-height:1.65;margin:0}
-    .plans{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;position:relative;z-index:1}.plan{border:1px solid rgba(51,33,22,.12);border-radius:26px;padding:clamp(25px,4vw,40px);background:#fffdf8;box-shadow:0 14px 28px rgba(75,43,24,.09);position:relative;overflow:hidden;transition:.3s}.plan:hover{transform:translateY(-8px);box-shadow:0 22px 38px rgba(75,43,24,.16)}.plan.featured{background:linear-gradient(145deg,#e92d61,#c71e51);color:#fff;box-shadow:0 17px 32px rgba(205,35,82,.28)}.tag{display:inline-block;padding:7px 11px;border-radius:99px;background:#fff0c4;color:#725124;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.featured .tag{background:rgba(255,255,255,.2);color:#fff}.size{font-family:Fraunces,serif;font-size:clamp(37px,5vw,52px);letter-spacing:-.06em;margin:23px 0 3px}.sub{font-size:13px;color:#765d50;margin:0}.featured .sub{color:#ffe2eb}.price{font-family:Fraunces,serif;font-size:56px;letter-spacing:-.065em;margin:29px 0 24px}.price small{font-family:'DM Sans',sans-serif;font-size:14px;letter-spacing:0;font-weight:600}.details{padding:0;margin:0 0 29px;list-style:none;font-size:13px;line-height:2}.details li:before{content:'✓';margin-right:9px;color:var(--pink);font-weight:800}.featured .details li:before{color:#ffe0a3}.order{display:flex;justify-content:center;align-items:center;gap:9px;border:0;width:100%;border-radius:999px;padding:15px 18px;background:var(--brown);color:#fff;font:700 14px 'DM Sans',sans-serif;cursor:pointer;transition:.25s}.order:hover{transform:translateY(-3px);background:#513526}.featured .order{background:#f9c254;color:#3b281b}.featured .order:hover{background:#ffe090}
-    #message{min-height:23px;text-align:center;margin:31px 0 0;color:#6a4534;font-weight:700;font-size:14px;position:relative;z-index:1}@media(max-width:620px){body{padding:0}.page{border-radius:0;min-height:100vh}.plans{grid-template-columns:1fr}header{margin-top:45px}}
-  </style>
-</head>
-<body>
-  <main class="page">
-    <nav><a class="brand" href="index.html">straw<i>bee</i></a><a class="back" href="index.html">← Back to home</a></nav>
-    <header><div class="kicker">Choose your sweet break</div><h1>Sizes made for every moment.</h1><p>Pick your perfect StrawBee strawberry milk shake with honey — a little joy for now, or enough to share with the whole family.</p></header>
-    <section class="plans" aria-label="StrawBee sizes and prices">
-      <article class="plan"><span class="tag">Little happiness</span><h2 class="size">200 ml</h2><p class="sub">Perfect for one sweet break</p><div class="price">৳50 <small>per bottle</small></div><ul class="details"><li>Real strawberry & honey</li><li>Rich, creamy milkshake</li><li>Ready to enjoy</li></ul><button class="order" data-size="200 ml">Order now <span>→</span></button></article>
-      <article class="plan featured"><span class="tag">Best for sharing</span><h2 class="size">750 ml</h2><p class="sub">Family pack — more happiness inside</p><div class="price">৳180 <small>per family pack</small></div><ul class="details"><li>Real strawberry & honey</li><li>Made for family moments</li><li>Better value for sharing</li></ul><button class="order" data-size="750 ml Family Pack">Order now <span>→</span></button></article>
-    </section>
-    <p id="message" role="status" aria-live="polite"></p>
-  </main>
-  <script>document.querySelectorAll('.order').forEach(button=>button.addEventListener('click',()=>{document.getElementById('message').textContent=`${button.dataset.size} selected — your StrawBee order is ready to place! 🍓`;}));</script>
-</body>
-</html>
+{
+  "name": "strawbee-cinematic",
+  "displayName": "StrawBee — Nature’s Sweetest Shake",
+  "description": "A cinematic, interactive premium product experience for StrawBee Strawberry Milk Shake with Honey.",
+  "instantAppType": "html"
+}
